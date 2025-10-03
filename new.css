@@ -1,0 +1,252 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Quicksand:wght@300..700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.header a {
+    color: #05fc1e;
+}
+
+li {
+    list-style-type: none;
+}
+
+.container {
+    max-width: 1250px;
+    width: 100%;
+    margin: auto;
+    padding: auto;
+}
+
+.musk {
+    background-color: #0F3460;
+}
+
+.steve {
+    background-color: #1B4F72;
+}
+
+.header {
+    padding: 30px;
+    background-color: #1A1A2E;
+}
+
+.list {
+    display: flex;
+    gap: 65px;
+}
+
+.img {
+    width: 181px;
+    height: 40px;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn {
+    padding: 11.5px 30px;
+    border: 1px solid #FFFFFF;
+    border-radius: 30px;
+    background-color: #1d0f96;
+    color: #FFFFFF;
+}
+
+.content2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    gap: 60px;
+}
+
+.img2 {
+    width: 550px;
+    height: 542px;
+}
+
+.list2 {
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+}
+
+.title {
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Semibold;
+    font-size: 30px;
+    width: 100%;
+}
+
+.info {
+    font-size: 10px;
+    font-family: Inter;
+    font-weight: 900;
+    color: #0270b5;
+}
+
+.text {
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 20px;
+    color: gray;
+}
+
+.link {
+    color: yellowgreen;
+}
+
+.link1 {
+    color: yellowgreen;
+}
+
+.text1 {
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 20px;
+}
+
+.content3 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+    font-family: Inter;
+    gap: 60px;
+}
+
+.list3 {
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+}
+
+.info2 {
+    font-size: 10px;
+    font-family: Inter;
+    font-weight: 900;
+    color: #2199e4;
+}
+
+.title2 {
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Semibold;
+    font-size: 30px;
+    width: 100%;
+}
+
+.img3 {
+    width: 550px;
+    height: 442px;
+}
+
+.title3 {
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Semibold;
+    font-size: 30px;
+    width: 100%;
+}
+.divv {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-bottom: 20px;
+}
+
+.content4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.book {
+    background-color: #2C3E50;
+    display: flex;
+    flex-direction: column;
+    font-family: Inter;
+}
+
+.text3 {
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 17px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    color: #FFFFFF;
+}
+
+.book a {
+    color: aqua;
+}
+
+.footer {
+    background-color: #16213E;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    
+}
+
+.jjj {
+    width: 262px;
+    height: 58px;
+}
+
+.content5 {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    align-items: center;
+}
+
+.list4 {
+    display: flex;
+    gap: 40px;
+}
+
+.card2 {
+    display: flex;
+    gap: 25px;
+    color: #ffff;
+}
+
+.link2 {
+    color: gold;
+}
+
+.card3 {
+    display: flex;
+    justify-content: space-between;
+}
+.card3 a {
+    color: #cdfa02;
+
+}
+.lliinnkk:hover {
+    width: 50px;
+    height: 20px;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+}
